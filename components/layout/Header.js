@@ -34,27 +34,22 @@ export default function Header() {
             {/* AgriVision Brand Logo */}
             <Link
               href="/"
-              className="flex items-center gap-3.5 focus-visible:outline-2 focus-visible:outline-forest-900 rounded-sm"
+              className="flex items-center gap-3 focus-visible:outline-2 focus-visible:outline-forest-900 rounded-sm"
               aria-label="AgriVision Home"
             >
-              <div className="relative w-11 h-11 rounded-sm overflow-hidden bg-white p-1 border border-border-subtle shadow-2xs">
+              <div className="relative w-9 h-9 sm:w-10 sm:h-10 shrink-0">
                 <Image
                   src="/brand/agrivision-logo.png"
                   alt="AgriVision Logo"
                   fill
-                  sizes="44px"
+                  sizes="40px"
                   className="object-contain"
                   priority
                 />
               </div>
-              <div className="flex flex-col">
-                <span className="font-serif text-2xl font-bold tracking-tight text-forest-950">
-                  AgriVision
-                </span>
-                <span className="text-[10px] font-semibold tracking-wider text-soil-700 uppercase -mt-0.5">
-                  Agricultural Platform
-                </span>
-              </div>
+              <span className="font-serif text-2xl sm:text-[1.65rem] font-bold tracking-tight text-forest-950 leading-none">
+                AgriVision
+              </span>
             </Link>
 
             {/* Desktop Navigation */}

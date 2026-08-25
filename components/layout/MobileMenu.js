@@ -63,17 +63,17 @@ export default function MobileMenu({
         {/* Header inside drawer */}
         <div>
           <div className="flex items-center justify-between pb-6 border-b border-border-subtle">
-            <div className="flex items-center gap-3">
-              <div className="relative w-9 h-9 rounded-sm overflow-hidden bg-white p-1 border border-border-subtle shadow-xs">
+            <div className="flex items-center gap-2.5">
+              <div className="relative w-8 h-8 shrink-0">
                 <Image
                   src="/brand/agrivision-logo.png"
                   alt="AgriVision Logo"
                   fill
-                  sizes="36px"
+                  sizes="32px"
                   className="object-contain"
                 />
               </div>
-              <span className="font-serif text-xl font-bold tracking-tight text-forest-950">
+              <span className="font-serif text-xl font-bold tracking-tight text-forest-950 leading-none">
                 AgriVision
               </span>
             </div>

@@ -16,11 +16,11 @@ export const FOOTER_SECTIONS = {
   ],
   support: [
     { name: "FAQ", href: "/faq" },
-    { name: "Contact", href: "/about#contact" },
+    { name: "Contact", href: "/contact" },
   ],
   legal: [
-    { name: "Privacy Policy", href: "/#privacy" },
-    { name: "Terms & Conditions", href: "/#terms" },
+    { name: "Privacy Policy", href: "/privacy" },
+    { name: "Terms & Conditions", href: "/terms" },
   ],
   download: [
     { name: "Download APK", href: "/downloads/agrivision.apk" },

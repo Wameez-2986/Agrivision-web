@@ -1,19 +1,34 @@
 import ContactHero from "@/components/contact/ContactHero";
 import ContactInfoBlock from "@/components/contact/ContactInfoBlock";
 import ContactCTA from "@/components/contact/ContactCTA";
+import BreadcrumbSchema from "@/components/seo/BreadcrumbSchema";
 
 export const metadata = {
-  title: "Contact — AgriVision Agricultural Platform",
+  title: {
+    absolute: "Contact AgriVision | Support & App Information",
+  },
   description:
-    "Official contact and technical support channels for the AgriVision Android application and agricultural platform.",
+    "Contact the AgriVision team for technical assistance, APK installation support, feedback on mandi rates, and general agricultural platform inquiries.",
+  alternates: {
+    canonical: "/contact",
+  },
+  openGraph: {
+    title: "Contact AgriVision | Support & App Information",
+    description:
+      "Contact the AgriVision team for technical assistance, APK installation support, feedback on mandi rates, and general agricultural platform inquiries.",
+    url: "/contact",
+  },
 };
 
 export default function ContactPage() {
   return (
-    <div className="flex flex-col">
-      <ContactHero />
-      <ContactInfoBlock />
-      <ContactCTA />
-    </div>
+    <>
+      <BreadcrumbSchema items={[{ name: "Contact", url: "/contact" }]} />
+      <div className="flex flex-col">
+        <ContactHero />
+        <ContactInfoBlock />
+        <ContactCTA />
+      </div>
+    </>
   );
 }

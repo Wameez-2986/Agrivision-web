@@ -21,33 +21,63 @@ export const metadata = {
     process.env.NEXT_PUBLIC_SITE_URL || "https://agrivision.in"
   ),
   title: {
-    default: "AgriVision — Agricultural Marketplace & Farmer Support",
+    default: "AgriVision | Agricultural Marketplace & Farmer Support App",
     template: "%s | AgriVision",
   },
   description:
-    "Official website for AgriVision: connecting Indian farmers and buyers directly, featuring live mandi rates, localized weather, government subsidies, and crop disease diagnosis.",
+    "AgriVision connects farmers directly with buyers and provides agricultural tools including marketplace listings, subsidies, weather information, disease detection, agricultural news and live mandi rates.",
   keywords: [
     "AgriVision",
-    "agriculture marketplace",
-    "Indian farmers",
-    "APMC mandi rates",
-    "crop disease detection",
-    "agricultural subsidies",
-    "farmgate produce",
-    "Android agricultural app",
+    "agricultural marketplace",
+    "farmer marketplace",
+    "farmers marketplace India",
+    "agricultural app for farmers",
+    "farmer support app",
+    "agriculture app for farmers",
+    "buy directly from farmers",
+    "direct farmer marketplace",
+    "live mandi rates",
+    "crop disease detection app",
+    "agriculture weather app",
+    "farmer subsidy information",
+    "AgriVision APK",
+    "AgriVision download",
   ],
   icons: {
     icon: "/brand/agrivision-logo.png",
     apple: "/brand/agrivision-logo.png",
   },
+  manifest: "/manifest.webmanifest",
   openGraph: {
-    title: "AgriVision — Agricultural Marketplace & Farmer Support",
+    title: "AgriVision | Agricultural Marketplace & Farmer Support App",
     description:
-      "Official website for AgriVision: connecting Indian farmers and buyers directly with live mandi rates and crop support.",
+      "AgriVision connects farmers directly with buyers and provides agricultural tools including marketplace listings, subsidies, weather information, disease detection, agricultural news and live mandi rates.",
     url: "https://agrivision.in",
     siteName: "AgriVision",
     locale: "en_IN",
     type: "website",
+    images: [
+      {
+        url: "/images/hero_field.jpg",
+        width: 1200,
+        height: 630,
+        alt: "AgriVision — From the field to the buyer. Agricultural Marketplace & Farmer Support Platform",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AgriVision | Agricultural Marketplace & Farmer Support App",
+    description:
+      "AgriVision connects farmers directly with buyers and provides agricultural tools including marketplace listings, subsidies, weather information, disease detection, agricultural news and live mandi rates.",
+    images: ["/images/hero_field.jpg"],
+  },
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || "",
+    yandex: process.env.NEXT_PUBLIC_YANDEX_SITE_VERIFICATION || "",
+    other: {
+      "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION || "",
+    },
   },
 };
 

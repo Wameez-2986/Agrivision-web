@@ -1,20 +1,34 @@
 import LegalPageLayout from "@/components/legal/LegalPageLayout";
 import LegalSection from "@/components/legal/LegalSection";
+import BreadcrumbSchema from "@/components/seo/BreadcrumbSchema";
 
 export const metadata = {
-  title: "Privacy Policy — AgriVision Agricultural Platform",
+  title: {
+    absolute: "AgriVision Privacy Policy",
+  },
   description:
-    "Privacy Policy for the AgriVision Android application and website, explaining how user and produce listing information is collected, used, and protected.",
+    "Read the official AgriVision Privacy Policy explaining how account details, produce listings, camera diagnostics, and user data are protected.",
+  alternates: {
+    canonical: "/privacy",
+  },
+  openGraph: {
+    title: "AgriVision Privacy Policy",
+    description:
+      "Read the official AgriVision Privacy Policy explaining how account details, produce listings, camera diagnostics, and user data are protected.",
+    url: "/privacy",
+  },
 };
 
 export default function PrivacyPage() {
   return (
-    <LegalPageLayout
-      title="Privacy Policy"
-      badge="Privacy & Data Practices"
-      lastUpdated="2026"
-      intro="This Privacy Policy describes how AgriVision ('we', 'us', or 'the platform') handles personal and operational information when you use our official Android mobile application and website."
-    >
+    <>
+      <BreadcrumbSchema items={[{ name: "Privacy Policy", url: "/privacy" }]} />
+      <LegalPageLayout
+        title="Privacy Policy"
+        badge="Privacy & Data Practices"
+        lastUpdated="2026"
+        intro="This Privacy Policy describes how AgriVision ('we', 'us', or 'the platform') handles personal and operational information when you use our official Android mobile application and website."
+      >
       <LegalSection number="1" title="Introduction">
         <p>
           AgriVision operates an agricultural marketplace and farmer support platform designed to connect cultivators with buyers and provide essential farming intelligence. We respect user privacy and are committed to handling your data transparently.
@@ -111,5 +125,6 @@ export default function PrivacyPage() {
         </div>
       </LegalSection>
     </LegalPageLayout>
+    </>
   );
 }

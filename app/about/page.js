@@ -4,22 +4,37 @@ import FarmerPerspective from "@/components/about/FarmerPerspective";
 import BuyerPerspective from "@/components/about/BuyerPerspective";
 import PlatformStory from "@/components/about/PlatformStory";
 import AboutCTA from "@/components/about/AboutCTA";
+import BreadcrumbSchema from "@/components/seo/BreadcrumbSchema";
 
 export const metadata = {
-  title: "About — AgriVision Agricultural Platform",
+  title: {
+    absolute: "About AgriVision | Connecting Farmers and Buyers",
+  },
   description:
-    "Learn about AgriVision: bridging Indian farmers and buyers directly, providing real-time mandi prices, localized weather, and plant health diagnostics.",
+    "Learn about AgriVision, our agricultural purpose, and how our dual-dashboard Android app brings cultivators and buyers closer with transparent tools.",
+  alternates: {
+    canonical: "/about",
+  },
+  openGraph: {
+    title: "About AgriVision | Connecting Farmers and Buyers",
+    description:
+      "Learn about AgriVision, our agricultural purpose, and how our dual-dashboard Android app brings cultivators and buyers closer with transparent tools.",
+    url: "/about",
+  },
 };
 
 export default function AboutPage() {
   return (
-    <div className="flex flex-col">
-      <AboutHero />
-      <WhyAgriVision />
-      <FarmerPerspective />
-      <BuyerPerspective />
-      <PlatformStory />
-      <AboutCTA />
-    </div>
+    <>
+      <BreadcrumbSchema items={[{ name: "About", url: "/about" }]} />
+      <div className="flex flex-col">
+        <AboutHero />
+        <WhyAgriVision />
+        <FarmerPerspective />
+        <BuyerPerspective />
+        <PlatformStory />
+        <AboutCTA />
+      </div>
+    </>
   );
 }

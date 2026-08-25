@@ -1,20 +1,34 @@
 import LegalPageLayout from "@/components/legal/LegalPageLayout";
 import LegalSection from "@/components/legal/LegalSection";
+import BreadcrumbSchema from "@/components/seo/BreadcrumbSchema";
 
 export const metadata = {
-  title: "Terms & Conditions — AgriVision Agricultural Platform",
+  title: {
+    absolute: "AgriVision Terms & Conditions",
+  },
   description:
-    "Terms and Conditions governing the use of the AgriVision Android application, marketplace listings, and direct agricultural communications.",
+    "Review the Terms and Conditions governing the use of the AgriVision Android mobile application, marketplace listings, and direct trade interactions.",
+  alternates: {
+    canonical: "/terms",
+  },
+  openGraph: {
+    title: "AgriVision Terms & Conditions",
+    description:
+      "Review the Terms and Conditions governing the use of the AgriVision Android mobile application, marketplace listings, and direct trade interactions.",
+    url: "/terms",
+  },
 };
 
 export default function TermsPage() {
   return (
-    <LegalPageLayout
-      title="Terms & Conditions"
-      badge="User Agreement"
-      lastUpdated="2026"
-      intro="These Terms & Conditions govern your access to and use of the AgriVision official Android application and website. Please read them carefully before creating an account or listing produce."
-    >
+    <>
+      <BreadcrumbSchema items={[{ name: "Terms & Conditions", url: "/terms" }]} />
+      <LegalPageLayout
+        title="Terms & Conditions"
+        badge="User Agreement"
+        lastUpdated="2026"
+        intro="These Terms & Conditions govern your access to and use of the AgriVision official Android application and website. Please read them carefully before creating an account or listing produce."
+      >
       <LegalSection number="1" title="Acceptance of Terms">
         <p>
           By creating an account, accessing the marketplace, or utilizing any feature within the AgriVision platform, you agree to comply with and be bound by these Terms & Conditions. If you do not agree, you must refrain from using the application.
@@ -108,5 +122,6 @@ export default function TermsPage() {
         </div>
       </LegalSection>
     </LegalPageLayout>
+    </>
   );
 }

@@ -21,8 +21,8 @@ export const metadata = {
   description:
     "Official website for AgriVision: connecting Indian farmers and buyers directly, featuring live mandi rates, localized weather, government subsidies, and crop disease diagnosis.",
   icons: {
-    icon: "/brand/logo.png",
-    apple: "/brand/logo.png",
+    icon: "/brand/agrivision-logo.png",
+    apple: "/brand/agrivision-logo.png",
   },
 };
 

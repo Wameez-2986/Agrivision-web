@@ -1,36 +1,35 @@
 export const NAV_LINKS = [
-  { name: "Overview", href: "#overview" },
-  { name: "Farmer App", href: "#farmer-experience" },
-  { name: "Buyer App", href: "#buyer-experience" },
-  { name: "App Features", href: "#features" },
-  { name: "Mandi & Weather", href: "#market-intel" },
+  { name: "Home", href: "/" },
+  { name: "About", href: "#about" },
+  { name: "Features", href: "#features" },
+  { name: "How It Works", href: "#how-it-works" },
+  { name: "Download", href: "#download" },
 ];
 
-export const FOOTER_LINKS = {
-  product: [
-    { name: "App Overview", href: "#overview" },
-    { name: "Farmer Dashboard", href: "#farmer-experience" },
-    { name: "Buyer Marketplace", href: "#buyer-experience" },
-    { name: "Live Mandi Rates", href: "#market-intel" },
-    { name: "Crop Disease Detection", href: "#features" },
+export const FOOTER_SECTIONS = {
+  navigation: [
+    { name: "Home", href: "/" },
+    { name: "About", href: "#about" },
+    { name: "Features", href: "#features" },
+    { name: "How It Works", href: "#how-it-works" },
+    { name: "Download", href: "#download" },
   ],
-  ecosystem: [
-    { name: "Agricultural Subsidies", href: "#features" },
-    { name: "Localized Weather Forecasts", href: "#market-intel" },
-    { name: "Farmer Direct Directory", href: "#buyer-experience" },
-    { name: "Agricultural News", href: "#features" },
+  support: [
+    { name: "FAQ", href: "#faq" },
+    { name: "Contact", href: "#contact" },
+  ],
+  legal: [
+    { name: "Privacy Policy", href: "#privacy" },
+    { name: "Terms & Conditions", href: "#terms" },
   ],
   download: [
-    { name: "Android APK (Latest)", href: "/downloads/agrivision-latest.apk" },
-    { name: "Installation Guide", href: "#download-guide" },
-    { name: "Release Notes", href: "#releases" },
+    { name: "Download APK", href: "/downloads/agrivision-latest.apk" },
   ],
 };
 
-export const SITE_CONFIG = {
+export const SITE_INFO = {
   name: "AgriVision",
-  tagline: "Agricultural Marketplace & Farmer Intelligence Platform",
   description:
-    "An official mobile platform connecting Indian farmers with direct buyers, real-time mandi rates, localized weather alerts, government subsidy information, and instant crop disease diagnostics.",
-  supportEmail: "contact@agrivision.in",
+    "AgriVision connects farmers, buyers and useful agricultural information through one platform.",
+  copyright: `© 2026 AgriVision`,
 };

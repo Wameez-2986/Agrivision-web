@@ -103,13 +103,22 @@ export default function Footer() {
               <ul className="space-y-3 text-sm">
                 {FOOTER_SECTIONS.download.map((item) => (
                   <li key={item.name}>
-                    <a
-                      href={item.href}
-                      download
-                      className="text-cream-200/70 hover:text-wheat-300 transition-colors focus-visible:outline-2 focus-visible:outline-wheat-400 rounded-xs inline-flex items-center gap-1.5"
-                    >
-                      <span>{item.name}</span>
-                    </a>
+                    {item.isDownload ? (
+                      <a
+                        href={item.href}
+                        download
+                        className="text-cream-200/70 hover:text-wheat-300 transition-colors focus-visible:outline-2 focus-visible:outline-wheat-400 rounded-xs inline-flex items-center gap-1.5"
+                      >
+                        <span>{item.name}</span>
+                      </a>
+                    ) : (
+                      <Link
+                        href={item.href}
+                        className="text-cream-200/70 hover:text-wheat-300 transition-colors focus-visible:outline-2 focus-visible:outline-wheat-400 rounded-xs inline-flex items-center gap-1.5"
+                      >
+                        <span>{item.name}</span>
+                      </Link>
+                    )}
                   </li>
                 ))}
               </ul>

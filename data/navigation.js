@@ -23,8 +23,12 @@ export const FOOTER_SECTIONS = {
     { name: "Terms & Conditions", href: "/terms" },
   ],
   download: [
-    { name: "Download APK", href: "/downloads/agrivision.apk" },
-    { name: "Download Portal", href: "/download" },
+    {
+      name: "Download APK",
+      href: "/downloads/agrivision.apk",
+      isDownload: true,
+    },
+    { name: "Download Portal", href: "/download", isDownload: false },
   ],
 };
 

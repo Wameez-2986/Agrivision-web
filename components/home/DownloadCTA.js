@@ -2,6 +2,7 @@ import Image from "next/image";
 import PageContainer from "@/components/layout/PageContainer";
 import Button from "@/components/ui/Button";
 import Badge from "@/components/ui/Badge";
+import { APK_CONFIG } from "@/data/download";
 
 export default function DownloadCTA() {
   return (
@@ -24,7 +25,8 @@ export default function DownloadCTA() {
 
               <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4 w-full sm:w-auto">
                 <Button
-                  href="/downloads/agrivision-latest.apk"
+                  href={APK_CONFIG.downloadPath}
+                  download={APK_CONFIG.filename}
                   variant="secondary"
                   size="lg"
                   className="w-full sm:w-auto"
@@ -43,12 +45,12 @@ export default function DownloadCTA() {
                     <polyline points="7 10 12 15 17 10" />
                     <line x1="12" y1="15" x2="12" y2="3" />
                   </svg>
-                  Download AgriVision
+                  {APK_CONFIG.ctaLabel}
                 </Button>
 
                 <div className="text-xs text-wheat-300/80 sm:ml-2">
-                  <p className="font-mono">agrivision-latest.apk</p>
-                  <p>Android 8.0 (Oreo) & Above</p>
+                  <p className="font-mono">{APK_CONFIG.filename}</p>
+                  <p>{APK_CONFIG.minAndroidVersion}</p>
                 </div>
               </div>
             </div>

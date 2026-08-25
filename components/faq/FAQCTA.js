@@ -2,6 +2,7 @@ import Image from "next/image";
 import PageContainer from "@/components/layout/PageContainer";
 import Button from "@/components/ui/Button";
 import Badge from "@/components/ui/Badge";
+import { APK_CONFIG } from "@/data/download";
 
 export default function FAQCTA() {
   return (
@@ -23,7 +24,8 @@ export default function FAQCTA() {
 
             <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
               <Button
-                href="/downloads/agrivision-latest.apk"
+                href={APK_CONFIG.downloadPath}
+                download={APK_CONFIG.filename}
                 variant="secondary"
                 size="lg"
               >
@@ -41,11 +43,11 @@ export default function FAQCTA() {
                   <polyline points="7 10 12 15 17 10" />
                   <line x1="12" y1="15" x2="12" y2="3" />
                 </svg>
-                Download AgriVision APK
+                {APK_CONFIG.ctaLabel}
               </Button>
 
               <span className="text-xs text-wheat-300/80">
-                Official Release • Android 8.0+ Required
+                Official Release • {APK_CONFIG.minAndroidVersion}
               </span>
             </div>
           </div>

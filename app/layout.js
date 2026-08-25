@@ -17,12 +17,37 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata = {
-  title: "AgriVision — Agricultural Marketplace & Farmer Intelligence Platform",
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL || "https://agrivision.in"
+  ),
+  title: {
+    default: "AgriVision — Agricultural Marketplace & Farmer Support",
+    template: "%s | AgriVision",
+  },
   description:
     "Official website for AgriVision: connecting Indian farmers and buyers directly, featuring live mandi rates, localized weather, government subsidies, and crop disease diagnosis.",
+  keywords: [
+    "AgriVision",
+    "agriculture marketplace",
+    "Indian farmers",
+    "APMC mandi rates",
+    "crop disease detection",
+    "agricultural subsidies",
+    "farmgate produce",
+    "Android agricultural app",
+  ],
   icons: {
     icon: "/brand/agrivision-logo.png",
     apple: "/brand/agrivision-logo.png",
+  },
+  openGraph: {
+    title: "AgriVision — Agricultural Marketplace & Farmer Support",
+    description:
+      "Official website for AgriVision: connecting Indian farmers and buyers directly with live mandi rates and crop support.",
+    url: "https://agrivision.in",
+    siteName: "AgriVision",
+    locale: "en_IN",
+    type: "website",
   },
 };
 

@@ -2,6 +2,7 @@ import Image from "next/image";
 import PageContainer from "@/components/layout/PageContainer";
 import Button from "@/components/ui/Button";
 import Badge from "@/components/ui/Badge";
+import { APK_CONFIG } from "@/data/download";
 
 export default function HeroSection() {
   return (
@@ -33,7 +34,8 @@ export default function HeroSection() {
             {/* Actions */}
             <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto">
               <Button
-                href="/downloads/agrivision-latest.apk"
+                href={APK_CONFIG.downloadPath}
+                download={APK_CONFIG.filename}
                 variant="primary"
                 size="lg"
               >
@@ -54,7 +56,7 @@ export default function HeroSection() {
                 Download the App
               </Button>
 
-              <Button href="#features" variant="outline" size="lg">
+              <Button href="/features" variant="outline" size="lg">
                 Explore Features
               </Button>
             </div>

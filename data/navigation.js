@@ -3,7 +3,7 @@ export const NAV_LINKS = [
   { name: "About", href: "/about" },
   { name: "Features", href: "/features" },
   { name: "How It Works", href: "/how-it-works" },
-  { name: "Download", href: "/#download" },
+  { name: "Download", href: "/download" },
 ];
 
 export const FOOTER_SECTIONS = {
@@ -12,18 +12,19 @@ export const FOOTER_SECTIONS = {
     { name: "About", href: "/about" },
     { name: "Features", href: "/features" },
     { name: "How It Works", href: "/how-it-works" },
-    { name: "Download", href: "/#download" },
+    { name: "Download", href: "/download" },
   ],
   support: [
     { name: "FAQ", href: "/faq" },
     { name: "Contact", href: "/about#contact" },
   ],
   legal: [
-    { name: "Privacy Policy", href: "#privacy" },
-    { name: "Terms & Conditions", href: "#terms" },
+    { name: "Privacy Policy", href: "/#privacy" },
+    { name: "Terms & Conditions", href: "/#terms" },
   ],
   download: [
-    { name: "Download APK", href: "/downloads/agrivision-latest.apk" },
+    { name: "Download APK", href: "/downloads/agrivision.apk" },
+    { name: "Download Portal", href: "/download" },
   ],
 };
 

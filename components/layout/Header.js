@@ -7,6 +7,7 @@ import PageContainer from "@/components/layout/PageContainer";
 import MobileMenu from "@/components/layout/MobileMenu";
 import Button from "@/components/ui/Button";
 import { NAV_LINKS } from "@/data/navigation";
+import { APK_CONFIG } from "@/data/download";
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -75,7 +76,7 @@ export default function Header() {
             {/* Desktop CTA Action */}
             <div className="hidden md:flex items-center gap-4">
               <Button
-                href="/downloads/agrivision-latest.apk"
+                href={APK_CONFIG.downloadPath}
                 variant="primary"
                 size="md"
               >
@@ -131,7 +132,7 @@ export default function Header() {
         isOpen={mobileMenuOpen}
         onClose={() => setMobileMenuOpen(false)}
         navLinks={NAV_LINKS}
-        ctaHref="/downloads/agrivision-latest.apk"
+        ctaHref={APK_CONFIG.downloadPath}
       />
     </>
   );

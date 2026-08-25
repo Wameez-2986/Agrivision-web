@@ -1,18 +1,18 @@
 export const NAV_LINKS = [
   { name: "Home", href: "/" },
-  { name: "About", href: "#about" },
-  { name: "Features", href: "#features" },
-  { name: "How It Works", href: "#how-it-works" },
-  { name: "Download", href: "#download" },
+  { name: "About", href: "/about" },
+  { name: "Features", href: "/features" },
+  { name: "How It Works", href: "/#how-it-works" },
+  { name: "Download", href: "/#download" },
 ];
 
 export const FOOTER_SECTIONS = {
   navigation: [
     { name: "Home", href: "/" },
-    { name: "About", href: "#about" },
-    { name: "Features", href: "#features" },
-    { name: "How It Works", href: "#how-it-works" },
-    { name: "Download", href: "#download" },
+    { name: "About", href: "/about" },
+    { name: "Features", href: "/features" },
+    { name: "How It Works", href: "/#how-it-works" },
+    { name: "Download", href: "/#download" },
   ],
   support: [
     { name: "FAQ", href: "#faq" },

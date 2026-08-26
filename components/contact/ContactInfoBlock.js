@@ -52,7 +52,7 @@ export default function ContactInfoBlock() {
                   Questions regarding agricultural mandi coverage, cultivator listings, or institutional procurement.
                 </p>
                 <div className="text-xs font-mono text-forest-950 font-semibold p-2 bg-cream-100 rounded-xs border border-border-subtle/60 break-all">
-                  contact@agrivision.in
+                  syedwameez67@gmail.com
                 </div>
               </div>
             </div>

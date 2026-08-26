@@ -61,7 +61,7 @@ export default function DownloadHero() {
               {/* Screen Display */}
               <div className="flex-1 rounded-[22px] bg-cream-50 border border-border-subtle/50 p-5 flex flex-col items-center justify-between text-center">
                 <div className="w-full">
-                  <div className="relative w-14 h-14 mx-auto mb-3 bg-white p-1 rounded-sm border border-border-subtle shadow-xs">
+                  <div className="relative w-14 h-14 mx-auto mb-3">
                     <Image
                       src="/brand/agrivision-logo.png"
                       alt="AgriVision Emblem"

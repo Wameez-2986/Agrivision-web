@@ -15,7 +15,7 @@ export default function NotFound() {
     <div className="py-20 md:py-32 bg-cream-50 flex items-center min-h-[70vh]">
       <PageContainer size="narrow">
         <div className="bg-cream-100/70 border border-border-subtle p-8 sm:p-12 rounded-sm text-center flex flex-col items-center shadow-xs">
-          <div className="relative w-16 h-16 mb-4 bg-white p-2 rounded-sm border border-border-subtle shadow-2xs">
+          <div className="relative w-16 h-16 mb-4">
             <Image
               src="/brand/agrivision-logo.png"
               alt="AgriVision Logo"

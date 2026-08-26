@@ -17,7 +17,7 @@ export default function Footer() {
               href="/"
               className="flex items-center gap-3.5 focus-visible:outline-2 focus-visible:outline-wheat-400 rounded-sm w-fit"
             >
-              <div className="relative w-10 h-10 rounded-sm overflow-hidden bg-white p-1">
+              <div className="relative w-10 h-10 shrink-0">
                 <Image
                   src="/brand/agrivision-logo.png"
                   alt="AgriVision Logo"

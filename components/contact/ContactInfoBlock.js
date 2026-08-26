@@ -36,7 +36,7 @@ export default function ContactInfoBlock() {
                   Inquiries regarding APK installation, disease scanning functionality, or crash logs.
                 </p>
                 <div className="text-xs font-mono text-forest-950 font-semibold p-2 bg-cream-100 rounded-xs border border-border-subtle/60 break-all">
-                  support@agrivision.in
+                  syedwameez67@gmail.com
                 </div>
               </div>
 

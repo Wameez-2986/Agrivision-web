@@ -116,7 +116,7 @@ export default function TermsPage() {
           For legal inquiries, feedback, or notices regarding these terms, please contact:
         </p>
         <div className="p-4 bg-cream-100/70 border border-border-subtle rounded-xs text-xs font-mono">
-          Email: contact@agrivision.in / support@agrivision.in
+          Email: syedwameez67@gmail.com / syedwameez67@gmail.com
           <br />
           Platform: AgriVision Official Android Distribution
         </div>

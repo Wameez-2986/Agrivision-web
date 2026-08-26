@@ -119,7 +119,7 @@ export default function PrivacyPage() {
           If you have questions, feedback, or privacy-related inquiries regarding the AgriVision application, please contact:
         </p>
         <div className="p-4 bg-cream-100/70 border border-border-subtle rounded-xs text-xs font-mono">
-          Email: support@agrivision.in / contact@agrivision.in
+          Email: syedwameez67@gmail.com / syedwameez67@gmail.com
           <br />
           Platform: AgriVision Official Android Distribution
         </div>

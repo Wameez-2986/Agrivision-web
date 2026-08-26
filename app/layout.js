@@ -18,7 +18,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 
 export const metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "https://agrivision.in"
+    process.env.NEXT_PUBLIC_SITE_URL || "https://agrivision-1.vercel.app/"
   ),
   title: {
     default: "AgriVision | Agricultural Marketplace & Farmer Support App",

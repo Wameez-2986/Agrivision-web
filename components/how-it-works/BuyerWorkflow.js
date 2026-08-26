@@ -8,7 +8,7 @@ export default function BuyerWorkflow() {
     {
       num: "01",
       title: "Create an account",
-      desc: "Install the Android application and register with your mobile phone. Select Buyer mode to unlock direct produce discovery and grower profiles.",
+      desc: "Install the Android application and register with your email id and password. Select Buyer mode to unlock direct produce discovery and grower profiles.",
     },
     {
       num: "02",

@@ -1,6 +1,4 @@
 import DownloadHero from "@/components/download/DownloadHero";
-import QRCodeSection from "@/components/download/QRCodeSection";
-import AppScreenshots from "@/components/download/AppScreenshots";
 import InstallationGuide from "@/components/download/InstallationGuide";
 import DownloadTrustSection from "@/components/download/DownloadTrustSection";
 import SoftwareAppSchema from "@/components/seo/SoftwareAppSchema";
@@ -30,8 +28,6 @@ export default function DownloadPage() {
       <BreadcrumbSchema items={[{ name: "Download", url: "/download" }]} />
       <div className="flex flex-col">
         <DownloadHero />
-        <QRCodeSection />
-        <AppScreenshots />
         <InstallationGuide />
         <DownloadTrustSection />
       </div>

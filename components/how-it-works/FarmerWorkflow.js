@@ -8,7 +8,7 @@ export default function FarmerWorkflow() {
     {
       num: "01",
       title: "Create an account",
-      desc: "Install the AgriVision Android APK, open the application, and register with your mobile phone number. Select Farmer mode to access the producer dashboard.",
+      desc: "Install the AgriVision Android APK, open the application, and register with your email id and password. Select Farmer mode to access the producer dashboard.",
     },
     {
       num: "02",

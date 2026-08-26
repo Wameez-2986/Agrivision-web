@@ -25,7 +25,7 @@ export default function QRCodeSection() {
           </div>
 
           {/* Crisp Vector QR Code */}
-          <div className="p-4 bg-white border border-border-strong/60 rounded-sm shadow-xs flex-shrink-0 flex flex-col items-center">
+          <div className="p-4 bg-white border border-border-strong/60 rounded-sm shadow-xs shrink-0 flex flex-col items-center">
             <svg
               className="w-40 h-40 text-forest-950"
               viewBox="0 0 100 100"

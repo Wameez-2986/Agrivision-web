@@ -52,7 +52,7 @@ export default function DownloadHero() {
 
           {/* Device Mockup Frame Column */}
           <div className="lg:col-span-5 flex justify-center">
-            <div className="w-full max-w-[300px] aspect-[9/18] rounded-[32px] border-4 border-forest-950 bg-forest-950 p-2.5 shadow-xl relative overflow-hidden flex flex-col justify-between">
+            <div className="w-full max-w-75 aspect-9/18 rounded-4xl border-4 border-forest-950 bg-forest-950 p-2.5 shadow-xl relative overflow-hidden flex flex-col justify-between">
               {/* Speaker notch */}
               <div className="w-18 h-3.5 bg-forest-900 rounded-full mx-auto mb-2 flex items-center justify-center">
                 <div className="w-2.5 h-2.5 rounded-full bg-forest-800"></div>

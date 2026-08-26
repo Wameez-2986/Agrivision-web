@@ -19,7 +19,7 @@ export default function DownloadButton({
     >
       {showIcon && (
         <svg
-          className="w-5 h-5 mr-2 flex-shrink-0"
+          className="w-5 h-5 mr-2 shrink-0"
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"

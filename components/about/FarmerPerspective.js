@@ -75,7 +75,7 @@ export default function FarmerPerspective() {
           {/* Photography Column */}
           <div className="lg:col-span-5">
             <div className="bg-white border border-border-strong/60 p-3 rounded-sm shadow-xs">
-              <div className="relative aspect-[4/5] rounded-xs overflow-hidden">
+              <div className="relative aspect-4/5 rounded-xs overflow-hidden">
                 <Image
                   src="/images/farmer_crop.jpg"
                   alt="Farmer holding healthy crop in rural India"

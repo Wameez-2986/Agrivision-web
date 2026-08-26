@@ -64,7 +64,7 @@ export default function FarmerFeatures() {
                   </p>
 
                   {item.image && (
-                    <div className="relative aspect-[16/9] rounded-xs overflow-hidden border border-border-subtle mb-4">
+                    <div className="relative aspect-video rounded-xs overflow-hidden border border-border-subtle mb-4">
                       <Image
                         src={item.image}
                         alt={item.title}

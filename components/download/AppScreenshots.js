@@ -42,7 +42,7 @@ export default function AppScreenshots() {
                 </div>
 
                 {/* Smartphone Screen Placeholder Silhouette */}
-                <div className="w-full aspect-[9/16] rounded-[20px] border-2 border-forest-950/80 bg-forest-950 p-2 shadow-xs mb-4 flex flex-col justify-between relative overflow-hidden">
+                <div className="w-full aspect-9/16 rounded-[20px] border-2 border-forest-950/80 bg-forest-950 p-2 shadow-xs mb-4 flex flex-col justify-between relative overflow-hidden">
                   <div className="w-12 h-2.5 bg-forest-900 rounded-full mx-auto mb-1.5 flex items-center justify-center">
                     <div className="w-1.5 h-1.5 rounded-full bg-forest-800"></div>
                   </div>

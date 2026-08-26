@@ -50,7 +50,7 @@ export default function FarmerEcosystem() {
             </div>
 
             <div className="lg:col-span-6">
-              <div className="relative aspect-[4/3] rounded-xs overflow-hidden border border-border-strong/50 shadow-2xs">
+              <div className="relative aspect-4/3 rounded-xs overflow-hidden border border-border-strong/50 shadow-2xs">
                 <Image
                   src="/images/farmer_crop.jpg"
                   alt="Indian farmer inspecting harvested crop in the field"

@@ -46,7 +46,7 @@ export default function BuyerWorkflow() {
           {/* Side Showcase Column */}
           <div className="lg:col-span-5 order-2 lg:order-1 sticky top-28">
             <div className="bg-white border border-border-strong/60 p-3 rounded-sm shadow-xs">
-              <div className="relative aspect-[4/5] rounded-xs overflow-hidden">
+              <div className="relative aspect-4/5 rounded-xs overflow-hidden">
                 <Image
                   src="/images/harvest_produce.jpg"
                   alt="Harvest produce in rustic baskets for market procurement"
@@ -78,7 +78,7 @@ export default function BuyerWorkflow() {
                 key={step.num}
                 className="bg-cream-100/60 border border-border-subtle p-6 rounded-sm flex items-start gap-5 relative"
               >
-                <div className="w-11 h-11 rounded-full bg-wheat-500 text-forest-950 flex-shrink-0 flex items-center justify-center font-mono font-bold text-sm shadow-2xs">
+                <div className="w-11 h-11 rounded-full bg-wheat-500 text-forest-950 shrink-0 flex items-center justify-center font-mono font-bold text-sm shadow-2xs">
                   {step.num}
                 </div>
 

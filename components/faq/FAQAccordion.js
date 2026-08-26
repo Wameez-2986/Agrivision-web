@@ -52,7 +52,7 @@ export default function FAQAccordion() {
                           </span>
 
                           <span
-                            className={`w-7 h-7 rounded-full flex-shrink-0 flex items-center justify-center border border-border-subtle bg-white text-forest-900 text-sm font-mono transition-transform duration-200 ${
+                            className={`w-7 h-7 rounded-full shrink-0 flex items-center justify-center border border-border-subtle bg-white text-forest-900 text-sm font-mono transition-transform duration-200 ${
                               isOpen ? "rotate-45 bg-cream-200" : ""
                             }`}
                             aria-hidden="true"

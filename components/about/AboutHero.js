@@ -58,7 +58,7 @@ export default function AboutHero() {
         {/* Framing Landscape Photography */}
         <div className="mt-14 max-w-5xl mx-auto">
           <div className="bg-white border border-border-strong/60 p-2.5 sm:p-3.5 rounded-sm shadow-xs">
-            <div className="relative aspect-[21/9] sm:aspect-[21/9] rounded-xs overflow-hidden">
+            <div className="relative aspect-21/9 sm:aspect-21/9 rounded-xs overflow-hidden">
               <Image
                 src="/images/hero_field.jpg"
                 alt="Panoramic view of agricultural wheat field in India"

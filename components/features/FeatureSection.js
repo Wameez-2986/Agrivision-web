@@ -75,7 +75,7 @@ export default function FeatureSection({
             }`}
           >
             <div className="bg-white border border-border-strong/60 p-2.5 sm:p-3 rounded-sm shadow-xs">
-              <div className="relative aspect-[4/3] rounded-xs overflow-hidden">
+              <div className="relative aspect-4/3 rounded-xs overflow-hidden">
                 <Image
                   src={image}
                   alt={imageCaption || title}

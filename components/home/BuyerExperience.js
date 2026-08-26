@@ -18,7 +18,7 @@ export default function BuyerExperience() {
           {/* Photography Column */}
           <div className="lg:col-span-5 order-2 lg:order-1">
             <div className="bg-white border border-border-strong/60 p-3 rounded-sm shadow-xs">
-              <div className="relative aspect-[4/3] rounded-xs overflow-hidden">
+              <div className="relative aspect-4/3 rounded-xs overflow-hidden">
                 <Image
                   src="/images/harvest_produce.jpg"
                   alt="Freshly harvested agricultural produce in rustic baskets"

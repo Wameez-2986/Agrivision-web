@@ -81,7 +81,7 @@ export default function HeroSection() {
           {/* Editorial Photography Frame Column */}
           <div className="lg:col-span-6">
             <div className="relative border border-border-strong/60 p-2 sm:p-3 bg-white rounded-sm shadow-xs">
-              <div className="relative aspect-[16/10] sm:aspect-[16/10] overflow-hidden rounded-xs">
+              <div className="relative aspect-16/10 sm:aspect-16/10 overflow-hidden rounded-xs">
                 <Image
                   src="/images/hero_field.jpg"
                   alt="Rural Indian agricultural landscape with golden wheat crops at sunset"

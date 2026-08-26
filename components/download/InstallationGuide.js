@@ -20,7 +20,7 @@ export default function InstallationGuide() {
               key={item.step}
               className="bg-cream-50 border border-border-subtle p-6 rounded-sm flex items-start gap-5 shadow-2xs"
             >
-              <div className="w-10 h-10 rounded-full bg-forest-900 text-wheat-200 flex-shrink-0 flex items-center justify-center font-mono font-bold text-sm shadow-2xs">
+              <div className="w-10 h-10 rounded-full bg-forest-900 text-wheat-200 shrink-0 flex items-center justify-center font-mono font-bold text-sm shadow-2xs">
                 {item.step}
               </div>
 

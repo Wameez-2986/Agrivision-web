@@ -30,7 +30,7 @@ export default function BuyerPerspective() {
           {/* Photography Column */}
           <div className="lg:col-span-5 order-2 lg:order-1">
             <div className="bg-white border border-border-strong/60 p-3 rounded-sm shadow-xs">
-              <div className="relative aspect-[4/5] rounded-xs overflow-hidden">
+              <div className="relative aspect-4/5 rounded-xs overflow-hidden">
                 <Image
                   src="/images/mandi_market.jpg"
                   alt="Traditional agricultural trade market in India"

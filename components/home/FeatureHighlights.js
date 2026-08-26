@@ -43,7 +43,7 @@ export default function FeatureHighlights() {
 
             <div className="lg:col-span-6">
               <div className="bg-white border border-border-strong/60 p-3 rounded-sm shadow-xs">
-                <div className="relative aspect-[4/3] rounded-xs overflow-hidden">
+                <div className="relative aspect-4/3 rounded-xs overflow-hidden">
                   <Image
                     src="/images/mandi_market.jpg"
                     alt="Traditional Indian agricultural grain mandi with sacks and weighing scale"
@@ -64,7 +64,7 @@ export default function FeatureHighlights() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             <div className="lg:col-span-6 order-2 lg:order-1">
               <div className="bg-white border border-border-strong/60 p-3 rounded-sm shadow-xs">
-                <div className="relative aspect-[4/3] rounded-xs overflow-hidden">
+                <div className="relative aspect-4/3 rounded-xs overflow-hidden">
                   <Image
                     src="/images/crop_disease.jpg"
                     alt="Close-up photograph of plant leaves under natural sunlight"
@@ -117,7 +117,7 @@ export default function FeatureHighlights() {
                 <p className="text-sm text-charcoal-600 leading-relaxed mb-6">
                   Localized temperature forecasts, expected precipitation dates, and humidity levels tailored to agricultural zones help prevent rain damage during harvesting and optimize fertilizer application.
                 </p>
-                <div className="relative aspect-[16/9] rounded-xs overflow-hidden border border-border-subtle mb-4">
+                <div className="relative aspect-video rounded-xs overflow-hidden border border-border-subtle mb-4">
                   <Image
                     src="/images/weather_sky.jpg"
                     alt="Indian agricultural fields under dramatic natural sky"

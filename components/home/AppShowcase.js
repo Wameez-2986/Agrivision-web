@@ -26,7 +26,7 @@ export default function AppShowcase() {
             </div>
 
             {/* Phone Silhouette Frame */}
-            <div className="w-full max-w-[280px] aspect-[9/18] rounded-[28px] border-4 border-forest-950 bg-forest-950 p-2 shadow-md relative overflow-hidden flex flex-col justify-between">
+            <div className="w-full max-w-70 aspect-9/18 rounded-[28px] border-4 border-forest-950 bg-forest-950 p-2 shadow-md relative overflow-hidden flex flex-col justify-between">
               {/* Speaker notch */}
               <div className="w-16 h-3.5 bg-forest-900 rounded-full mx-auto mb-2 flex items-center justify-center">
                 <div className="w-2 h-2 rounded-full bg-forest-800"></div>
@@ -78,7 +78,7 @@ export default function AppShowcase() {
             </div>
 
             {/* Phone Silhouette Frame */}
-            <div className="w-full max-w-[280px] aspect-[9/18] rounded-[28px] border-4 border-forest-950 bg-forest-950 p-2 shadow-md relative overflow-hidden flex flex-col justify-between">
+            <div className="w-full max-w-70 aspect-9/18 rounded-[28px] border-4 border-forest-950 bg-forest-950 p-2 shadow-md relative overflow-hidden flex flex-col justify-between">
               {/* Speaker notch */}
               <div className="w-16 h-3.5 bg-forest-900 rounded-full mx-auto mb-2 flex items-center justify-center">
                 <div className="w-2 h-2 rounded-full bg-forest-800"></div>
